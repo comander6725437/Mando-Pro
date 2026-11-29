@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg_dark">#101014</color>
+    <color name="panel">#1B1B22</color>
+    <color name="panel2">#222230</color>
+    <color name="accent">#5B8CFF</color>
+    <color name="green">#3ECF8E</color>
+    <color name="red">#EF5A5A</color>
+    <color name="blue">#4DA3FF</color>
+    <color name="coral">#FF7A59</color>
+    <color name="text_primary">#F2F2F5</color>
+    <color name="text_muted">#8A8A96</color>
+</resources>

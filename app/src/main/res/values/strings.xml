@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mando Pro</string>
+    <string name="accessibility_service_description">Permite que Mando Pro traduzca los toques de tu control flotante en toques reales sobre el juego que tenés abierto. No lee el contenido de la pantalla ni recolecta datos.</string>
+</resources>
